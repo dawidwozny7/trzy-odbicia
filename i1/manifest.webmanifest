@@ -1,0 +1,17 @@
+{
+  "name": "Trzy odbicia",
+  "short_name": "Trzy odbicia",
+  "description": "Krótkie animowane lekcje o głowie sportowca. Działa bez internetu, postęp zostaje w telefonie.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#15110E",
+  "theme_color": "#15110E",
+  "icons": [
+    { "src": "ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikona-maska-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
